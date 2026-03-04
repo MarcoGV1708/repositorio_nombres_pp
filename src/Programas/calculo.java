@@ -33,8 +33,20 @@ public class calculo {
         descuento = sbruto * 0.13;
         sneto = sbruto - descuento;
         
+        //Cambios para visualizarlo en GITHUB
+        System.out.println("");
+        System.out.println("RESULTADOS");
+        System.out.println("==================");
+        System.out.println("");
+        System.out.println("");
+        
+        System.out.println("Nombre del Empleado: " + empleado);
+        System.out.println("");
+        
         System.out.println("Sueldo Bruto: " + sbruto);
         System.out.println("Descuento: " + descuento);
         System.out.println("Sueldo Neto: " + sneto);
+        
+        
     }
 }
